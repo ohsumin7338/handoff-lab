@@ -6,7 +6,8 @@
     "subline": "두 개의 AI, 하나의 프로젝트, 끊기지 않는 개발 과정.",
     "subject": "POST LAB — SNS SAFE ZONE",
     "purpose": "서로 다른 AI가 동일한 최초 요청, 고정 검사, Git 저장소 및 인수인계 문서를 바탕으로 작업을 이어가고 기능을 완성할 수 있는지 검증한다.",
-    "repo": "https://github.com/ohsumin7338/post-lab"
+    "repo": "https://github.com/ohsumin7338/post-lab",
+    "reportRepo": "https://github.com/ohsumin7338/handoff-lab"
   },
   "limits": { "minutes": 45, "requests": 8, "source": "t05/EXPERIMENT_PLAN.md 2절 (V0에 포함, 실험 시작 전 확정)" },
   "ai": {
@@ -21,7 +22,7 @@
       ],
       "failRunsTotal": 3,
       "scope": ["안전영역 좌표 계산", "가이드 표시 ON/OFF", "렌더링 경계 검사", "이탈 방향·경고 표시", "실시간 재검사", "다운로드에서 가이드 제외", "고정 검사 10개 실행", "Git 버전 보존", "인수인계 문서 작성"],
-      "source": "AI A 세션 기록 메시지 시각(KST), 관리 기록 A_USAGE_RECORD"
+      "source": "AI A 세션 기록 메시지 시각(KST), 관리 세션 사용량 기록"
     },
     "B": {
       "startVersion": "V1", "endVersion": "V2",
@@ -33,7 +34,7 @@
       "failRunsTotal": 0,
       "questions": 0, "extraInfoGiven": 0, "handoffGapReported": false,
       "scope": ["저장소와 인수인계 문서만으로 환경 재현", "선택 문구 자동 위치 보정", "위험 문구 일괄 보정", "정상 문구 위치 유지", "보정 불가 문구 예외 처리", "고정 검사 10개 실행", "기존 회귀 검사 60건 실행", "최종 Git 버전 보존"],
-      "source": "AI B 세션 기록 메시지 시각(KST), 관리 기록 B_USAGE_RECORD"
+      "source": "AI B 세션 기록 메시지 시각(KST), 관리 세션 사용량 기록"
     }
   },
   "sessionEvents": [

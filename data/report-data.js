@@ -11,7 +11,8 @@ window.REPORT_DATA = {
   "subline": "두 개의 AI, 하나의 프로젝트, 끊기지 않는 개발 과정.",
   "subject": "POST LAB — SNS SAFE ZONE",
   "purpose": "서로 다른 AI가 동일한 최초 요청, 고정 검사, Git 저장소 및 인수인계 문서를 바탕으로 작업을 이어가고 기능을 완성할 수 있는지 검증한다.",
-  "repo": "https://github.com/ohsumin7338/post-lab"
+  "repo": "https://github.com/ohsumin7338/post-lab",
+  "reportRepo": "https://github.com/ohsumin7338/handoff-lab"
  },
  "limits": {
   "minutes": 45,
@@ -53,7 +54,7 @@ window.REPORT_DATA = {
     "Git 버전 보존",
     "인수인계 문서 작성"
    ],
-   "source": "AI A 세션 기록 메시지 시각(KST), 관리 기록 A_USAGE_RECORD"
+   "source": "AI A 세션 기록 메시지 시각(KST), 관리 세션 사용량 기록"
   },
   "B": {
    "startVersion": "V1",
@@ -83,7 +84,7 @@ window.REPORT_DATA = {
     "기존 회귀 검사 60건 실행",
     "최종 Git 버전 보존"
    ],
-   "source": "AI B 세션 기록 메시지 시각(KST), 관리 기록 B_USAGE_RECORD"
+   "source": "AI B 세션 기록 메시지 시각(KST), 관리 세션 사용량 기록"
   }
  },
  "sessionEvents": [

@@ -387,7 +387,10 @@
   $('#criteria').append(
     h('thead', {}, h('tr', {}, h('th', { scope: 'col' }, '기준'), h('th', { scope: 'col' }, '내용'), h('th', { scope: 'col' }, '근거 위치'))),
     h('tbody', {}, ...crit.map(([c, t, href]) => h('tr', {}, h('td', {}, h('code', {}, c)), h('td', {}, t), h('td', {}, h('a', { href }, $(href + ' h2').textContent))))));
-  $('#footer-src').textContent = `데이터 원본: data/report-data.js (V2 ${D.versions.V2.commit}에서 생성) · 편집기: app/ (V2 앱 파일 ${D.app.files}개 그대로)`;
+  $('#footer-src').append(
+    `데이터 원본: data/report-data.js (V2 ${D.versions.V2.commit}에서 생성) · 편집기: app/ (V2 앱 파일 ${D.app.files}개 그대로) · `,
+    h('a', { href: D.project.reportRepo, target: '_blank', rel: 'noopener' }, '보고서 소스 저장소'),
+    ' (공식 실험 소스 아님)');
 
   /* ---------- 공용: 썸네일·확대 보기·복사·인쇄 ---------- */
   function thumb(src, alt, large) {
