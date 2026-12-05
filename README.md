@@ -3,8 +3,9 @@
 > Can AI pick up where another AI left off?
 > 두 개의 AI, 하나의 프로젝트, 끊기지 않는 개발 과정.
 
-- **공개 보고서:** https://handoff-lab.vercel.app (배포 후 확정)
+- **공개 보고서:** https://handoff-lab.vercel.app
 - **실제 V2 편집기:** https://handoff-lab.vercel.app/app/index.html
+- **공식 실험 소스(V2):** https://github.com/ohsumin7338/post-lab/commit/23948e9737126007b6b5c553f84b0a8dd456a137
 
 ## 프로젝트 소개
 
